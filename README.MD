@@ -10,17 +10,21 @@ I build web products end to end: React and Next.js on the front, Node.js and Exp
 
 ## Selected work
 
-**DAAD** · multi-service e-learning platform
+### DAAD · multi-service e-learning platform
+
 Three LLM features wired through the platform's backend: exams generated from the teacher's uploaded material, each day's lesson content generated from those same files, and a revision assistant students use before exams. Node.js, Express, LLM APIs.
 
-**OptiVision** · optical shop management system ([code](https://github.com/Mahmoudshar0/Alnjoom-glasess))
-Customers, eye examinations, orders, invoices, inventory and financials in one system, behind JWT-authenticated APIs. TypeScript, React, Express, PostgreSQL, Prisma.
+### OptiVision · optical shop management system
 
-**TopScore** · IGCSE and American Diploma exam platform
+Customers, eye examinations, orders, invoices, inventory and financials in one system, behind JWT-authenticated APIs. TypeScript, React, Express, PostgreSQL, Prisma. [Code](https://github.com/Mahmoudshar0/Alnjoom-glasess)
+
+### TopScore · IGCSE and American Diploma exam platform
+
 Production platform for IGCSE and American Diploma students, with live sessions and progress reporting. React, Tailwind CSS, REST APIs.
 
-**Manara** · school e-learning platform ([code](https://github.com/Mahmoudshar0/Manara-Platform) · [live](https://manara-alpha.vercel.app))
-Video lessons with instant summaries, a teaching chatbot, and per-subject performance reports for students and teachers. React, deployed on AWS and Vercel.
+### Manara · school e-learning platform
+
+Video lessons with instant summaries, a teaching chatbot, and per-subject performance reports for students and teachers. React, deployed on AWS and Vercel. [Code](https://github.com/Mahmoudshar0/Manara-Platform) · [Live](https://manara-alpha.vercel.app)
 
 ## Stack
 
