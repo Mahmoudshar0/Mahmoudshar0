@@ -1,128 +1,40 @@
-<h1 align="center">
-I'm Mahmoud Alsoudy
-</h1>
-
-<h3 align="center">
-🚀 Full Stack Developer | Backend Engineer | DevOps Enthusiast
-</h3>
+<h1 align="center">Mahmoud Alsoudy</h1>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=29&pause=1000&color=00C4FF&center=true&vCenter=true&width=1000&lines=Full+Stack+Developer;Backend+Developer;DevOps+Engineer;React+%7C+Next.js+%7C+Node.js;Docker+%7C+AWS+%7C+CI%2FCD;Always+Learning+New+Technologies" />
+Full-stack developer · JavaScript and TypeScript · LLM features shipped inside real products
 </p>
 
+I build web products end to end: React and Next.js on the front, Node.js and Express behind, PostgreSQL and MongoDB underneath, deployed to Linux and AWS with Docker and GitHub Actions. Most of my recent work is LLM features inside products people actually use: generated course material, generated exams, and a revision assistant built on a teacher's own files.
 
-<!-- <img align="right" width="400" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/> -->
-<p align="center">
-<img align="center" width="900" src="./cover.jpeg"/>
-</p>
-<br /> 
+**Open to work.** Junior AI engineer, forward deployed engineer, or full-stack roles, in Egypt or remote.
 
+## Selected work
 
-<!-- # About Me -->
-<h1 align="center"> About Me </h1>
-I'm a passionate Full Stack Developer from Egypt 🇪🇬
+**DAAD** · multi-service e-learning platform
+Three LLM features wired through the platform's backend: exams generated from the teacher's uploaded material, each day's lesson content generated from those same files, and a revision assistant students use before exams. Node.js, Express, LLM APIs.
 
-I enjoy building scalable web applications, designing clean architectures, deploying production-ready systems, and solving real-world problems.
+**OptiVision** · optical shop management system ([code](https://github.com/Mahmoudshar0/Alnjoom-glasess))
+Customers, eye examinations, orders, invoices, inventory and financials in one system, behind JWT-authenticated APIs. TypeScript, React, Express, PostgreSQL, Prisma.
 
-Currently focusing on:
+**TopScore** · IGCSE and American Diploma exam platform
+Production platform for IGCSE and American Diploma students, with live sessions and progress reporting. React, Tailwind CSS, REST APIs.
 
-- ⚡ Backend Development
-- ☁️ DevOps & Cloud
-- 🐳 Docker
-- 🚀 CI/CD
-- 🤖 AI Integration
-- 🔐 Cybersecurity
+**Manara** · school e-learning platform ([code](https://github.com/Mahmoudshar0/Manara-Platform) · [live](https://manara-alpha.vercel.app))
+Video lessons with instant summaries, a teaching chatbot, and per-subject performance reports for students and teachers. React, deployed on AWS and Vercel.
 
-I believe great software isn't just about writing code—it's about creating reliable systems that users love.
+## Stack
 
+- **Front end:** React, Next.js, TypeScript, Tailwind CSS, React Query, Material UI
+- **Back end:** Node.js, Express, REST APIs, JWT, RBAC
+- **Data:** PostgreSQL, Prisma, MongoDB, Mongoose
+- **AI:** LLM APIs, grounded generation from user documents, Python, Flask for served regression models
+- **Infrastructure:** Linux, Nginx, Docker, GitHub Actions, AWS, Vercel
 
+## Background
 
-<br />
+B.Sc. Information Technology, 2021 to 2025, graduation project graded A+ · ITI full-stack program · Egypt · Arabic native, English fluent
 
-# Tech Stack
+## Contact
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,cpp,nextjs,angular,tailwind,aiscript,bootstrap,nodejs,express,mongodb,postgres,prisma,python,flask,debian,docker,aws,linux,nginx,bash,githubactions,git,github,materialui,kali,bots,vercel,redhat,redis,terraform,threejs,vscode,postman,figma&perline=12" />
-
-</p>
-
-<!--
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mahmoudshar0&show_icons=true&theme=tokyonight"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahmoudshar0&layout=compact&theme=tokyonight"/>
-
-</p>
--->
-<br />
-
-# Project Skills
-
-- 🏗️ Architected and developed scalable full-stack applications with clean, maintainable, and production-ready architectures.
-- ⚡ Built secure, high-performance RESTful APIs with authentication, authorization, RBAC, and optimized database operations.
-- 🤖 Integrated AI-powered solutions including Agentic RAG, intelligent chatbots, prediction models, and computer vision features.
-- 🗄️ Designed scalable PostgreSQL and MongoDB databases with efficient schemas, indexing, multi-tenancy, and data optimization.
-- ☁️ Deployed, configured, and maintained cloud-based applications on AWS, DigitalOcean, Hostinger VPS, and Vercel.
-- 🐳 Automated development and deployment workflows using Docker, GitHub Actions, CI/CD pipelines, Nginx, Linux, and PM2.
-- 📊 Delivered complete business solutions including SaaS platforms, POS systems, LMS platforms, e-commerce applications, and management dashboards.
-- 🔐 Applied modern security practices including JWT authentication, input validation, OWASP principles, tenant isolation, and secure API design.
-- 🚀 Optimized application scalability, reliability, and performance through caching, modular architecture, and continuous system improvements.
-- 🤝 Collaborated throughout the software lifecycle, transforming business requirements into reliable, user-focused, and production-ready solutions. 
-
-<br />
-
-# GitHub Streak
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mahmoudshar0&theme=tokyonight"/>
-</p>
-
-
-
-<br />
-
-# Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mahmoudshar0&theme=tokyo-night"/>
-</p>
-
-<br />
-
-
-# Connect With Me
-
-<p align="center">
-<a href="https://linkedin.com/in/mahmoud-alsoudy"><img src="https://skillicons.dev/icons?i=linkedin"/></a>&nbsp&nbsp&nbsp&nbsp
-<a href="https://github.com/Mahmoudshar0">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>&nbsp&nbsp&nbsp&nbsp
-<a href="mailto:dev.mahmoud.alsoudy@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-</p>
-
-<br />
-
----
-
-<br />
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=Mahmoudshar0&color=blue"/>
-</p>
-
-<br />
-
-<p align="center">
-
-> "First, solve the problem. Then, write the code."
-
-</p>
-
-<br />
-
-<h1 align="center">
-⭐ Thanks for visiting my profile!
-</h1>
+- Email: [dev.mahmoud.alsoudy@gmail.com](mailto:dev.mahmoud.alsoudy@gmail.com)
+- LinkedIn: [linkedin.com/in/mahmoud-alsoudy](https://linkedin.com/in/mahmoud-alsoudy)
